@@ -2,18 +2,18 @@
 #include <fcntl.h>
 #include <stdio.h>
 
-int main(void)
-{
-    int     fd;
-    char    *line;
-
-    fd = open("sjsj.txt", O_RDONLY);
-    while ((line = get_next_line(fd)) != NULL)
-    {
-        printf("%s", line);
-        free(line);
-    }
-
-    close(fd);
-    return (0);
+int main()
+{	
+	char *line;
+	char *lastline;
+	int fd;
+	fd = open("yusuf.txt", O_RDONLY);
+	if (fd < 0)
+		return (0);
+	lastline = NULL;
+	while(1)
+	{
+		line = get_next_line(fd);
+		
+	}
 }
